@@ -9,7 +9,7 @@ baseurl                  : "/LJT-Homepage"
 repository               : "hectorockwhisper/LJT-Homepage"
 
 author:
-  avatar           :
+  avatar           : "profile.png"
   name             : "Junteng Liu"
   pronouns         :
   bio              : "First-year Ph.D. candidate at the HKUST NLP Group researching natural language processing and machine learning."
