@@ -104,7 +104,6 @@ staticman:
       type               : "date"
       options:
         format           : "iso8601"
-        executor         : ""
 atom_feed:
   hide                   : false
   path                   :
